@@ -16,11 +16,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "RomCloud"
-// Moteur intégré (LibretroDroid repris dans le projet, rendu Vulkan ajouté).
-include(":libretrodroid")
-include(":core")
-include(":app")
-include(":tv")
+rootProject.name = "RomCloudPC"
 // RomCloud PC : moteur des jeux PC (Winlator Cmod), application compagnon (targetSdk 28).
 include(":pc")
